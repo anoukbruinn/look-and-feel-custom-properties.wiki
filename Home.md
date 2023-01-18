@@ -1,0 +1,4 @@
+# Analyseren
+# Ontwerpen
+# Bouwen
+# Testen 
